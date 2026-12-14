@@ -370,6 +370,14 @@ input[type="range"] {
   line-height: 1.45;
 }
 
+.story-figure a,
+.evidence-check a,
+.note a {
+  color: inherit;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+}
+
 .stat-band {
   display: grid;
   margin-top: 36px;
